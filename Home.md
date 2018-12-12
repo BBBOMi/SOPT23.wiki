@@ -5,7 +5,7 @@ API 명세서
 * [로그인](https://github.com/BBBOMi/SOPT23/wiki/로그인 "로그인")
 * 회원
   * [회원 조회](https://github.com/BBBOMi/SOPT23/wiki/%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C "회원 조회")
-  * 회원 가입
+  * [회원 가입](https://github.com/BBBOMi/SOPT23/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
   * 회원 정보 수정
   * 회원 탈퇴
 
