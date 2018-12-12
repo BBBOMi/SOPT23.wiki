@@ -2,7 +2,7 @@ Welcome to the SOPT23 seminar7 wiki!
 
 API 명세서
 
-* [로그인] [https://github.com/BBBOMi/SOPT23/wiki/로그인]
+* (https://github.com/BBBOMi/SOPT23/wiki/로그인 "로그인")
 * 회원
   * 회원 조회
   * 회원 가입
